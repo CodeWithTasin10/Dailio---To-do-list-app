@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To-Do Application</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <main class="app">
+    <h1>Dailio</h1>
+
+    <form id="todo-form" class="todo-form" novalidate>
+      <label for="todo-input" class="visually-hidden">New task</label>
+      <input id="todo-input" type="text" placeholder="Add a new task" autocomplete="off">
+      <button type="submit">Add task</button>
+    </form>
+    <p id="form-message" class="form-message" role="alert"></p>
+
+    <p id="count" class="count"></p>
+
+    <p id="status-loading" class="status" hidden>Loading tasks...</p>
+    <p id="status-error" class="status status-error" hidden></p>
+    <p id="status-empty" class="status" hidden>There are no tasks yet. Add your first task above.</p>
+
+    <ul id="todo-list" class="todo-list"></ul>
+
+    
+  </main>
+</body>
+</html>
