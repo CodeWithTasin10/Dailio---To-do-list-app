@@ -1,8 +1,6 @@
 # Dailio---To-do-list-app
 Software Development mini-project - To do list app
 
-# To-Do Application
-
 A to-do app (HTML, CSS, plain JavaScript) that loads tasks from an API and lets you add, complete and delete them. Changes live in memory only; a refresh reloads from the API.
 
 **API used:** https://jsonplaceholder.typicode.com/todos?_limit=10
