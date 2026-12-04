@@ -1,5 +1,3 @@
-// ui.js: builds and updates the HTML, nothing else..
-
 const form = document.getElementById("todo-form");
 const input = document.getElementById("todo-input");
 const formMessage = document.getElementById("form-message");
